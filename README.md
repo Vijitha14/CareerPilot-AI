@@ -278,7 +278,7 @@ For production deployment, environment variables should be configured through th
 
 ---
 
-## ☁️ Deployment
+##  Deployment
 
 CareerPilot uses separate frontend and backend deployments.
 
@@ -300,7 +300,7 @@ The Streamlit frontend communicates with the deployed FastAPI REST API hosted on
 
 
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - User authentication
 - Resume history
@@ -314,7 +314,7 @@ The Streamlit frontend communicates with the deployed FastAPI REST API hosted on
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 CareerPilot AI provides AI-assisted resume and career analysis. Scores and recommendations should be treated as guidance rather than guarantees of hiring outcomes or ATS performance.
 
@@ -330,6 +330,6 @@ GitHub: `Vijitha14`
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you find CareerPilot AI useful, consider giving the repository a ⭐ on GitHub.
